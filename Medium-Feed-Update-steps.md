@@ -1,4 +1,3 @@
-## Medium Feed Update steps
 
 * Open this [link](https://medium.com/we-are-apartments/latest?format=json)
 * Click the captcha checkbox
