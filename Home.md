@@ -1,1 +1,1 @@
-[Medium Feed Update Instrucitons](feed)
+[Medium Feed Update Steps](Medium-Feed-Update-steps)
